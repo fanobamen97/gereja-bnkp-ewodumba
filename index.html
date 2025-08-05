@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BNKP Ewodumba - Gereja Kristen Protestan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('bukit 4.jpg') no-repeat center center;
+            background-size: cover;
+            min-height: 80vh;
+        }
+        
+        .gallery-img {
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+        
+        .nav-item::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #facc15;
+            transition: width .3s;
+        }
+        
+        .nav-item:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header & Navigation -->
+    <header class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="Logo_BNKP.png" alt="Logo BNKP Ewodumba dengan simbol salib berwarna emas" class="h-12 w-12 mr-3">
+                <h1 class="text-2xl font-bold text-blue-900">BNKP EWODUMBA</h1>
+            </div>
+            
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8">
+                    <li><a href="#home" class="nav-item text-blue-900 hover:text-yellow-500">Beranda</a></li>
+                    <li><a href="#about" class="nav-item text-blue-900 hover:text-yellow-500">Tentang Kami</a></li>
+                    <li><a href="#schedule" class="nav-item text-blue-900 hover:text-yellow-500">Jadwal Ibadah</a></li>
+                    <li><a href="#gallery" class="nav-item text-blue-900 hover:text-yellow-500">Galeri</a></li>
+                    <li><a href="#contact" class="nav-item text-blue-900 hover:text-yellow-500">Kontak</a></li>
+                </ul>
+            </nav>
+            
+            <button id="mobile-menu-button" class="md:hidden text-blue-900">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-4 px-4 border-t">
+            <ul class="space-y-3">
+                <li><a href="#home" class="block text-blue-900 hover:text-yellow-500">Beranda</a></li>
+                <li><a href="#about" class="block text-blue-900 hover:text-yellow-500">Tentang Kami</a></li>
+                <li><a href="#schedule" class="block text-blue-900 hover:text-yellow-500">Jadwal Ibadah</a></li>
+                <li><a href="#gallery" class="block text-blue-900 hover:text-yellow-500">Galeri</a></li>
+                <li><a href="#contact" class="block text-blue-900 hover:text-yellow-500">Kontak</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero flex items-center justify-center text-white pt-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Gereja BNKP Ewodumba</h1>
+            <p class="text-xl md:text-2xl mb-8">Membangun Iman, Mengasihi Sesama, Menjadi Berkat</p>
+            <button class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full text-lg transition duration-300">
+                Pelayanan Kami
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Tentang Gereja Kami</h2>
+                <div class="w-24 h-1 bg-yellow-500 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center">                
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <img src="gedung grj.jpg" alt="Gedung gereja BNKP Ewodumba dengan arsitektur modern dan jemaat sedang keluar setelah ibadah" class="rounded-lg shadow-xl w-full">
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-bold text-blue-900 mb-4">Sejarah BNKP Ewodumba</h3>
+                    <p class="text-gray-700 mb-4">
+                        Gereja BNKP (Banua Niha Keriso Protestan) Ewodumba berdiri sejak tahun 1965 dan telah menjadi pusat kegiatan rohani dan sosial bagi masyarakat sekitar. Kami adalah bagian dari Gereja Protestan di Indonesia Barat (GPIB) yang berkomitmen untuk melayani dengan kasih.
+                    </p>
+                    <p class="text-gray-700 mb-4">
+                        Dengan semangat "Hilora Hili Hili" (Saling Mengasihi), kami terus mengembangkan pelayanan untuk menjangkau dan memberkati lebih banyak jiwa di seluruh penjuru.
+                    </p>
+                    <div class="flex items-center mt-6">
+                        <div class="flex items-center mr-8">
+                            <div class="bg-blue-100 p-3 rounded-full mr-3">
+                                <i class="fas fa-users text-blue-900 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-blue-900">100+</h4>
+                                <p class="text-sm text-gray-600">Jemaat Aktif</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-3">
+                                <i class="fas fa-church text-blue-900 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-blue-900">5+</h4>
+                                <p class="text-sm text-gray-600">Program Pelayanan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Worship Schedule Section -->
+    <section id="schedule" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Jadwal Ibadah</h2>
+                <div class="w-24 h-1 bg-yellow-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition duration-300">
+                    <div class="bg-blue-900 text-white p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-sun text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-2">Ibadah Minggu</h3>
+                    <p class="text-gray-600 mb-2">10.00 - 12.00 WIB</p>
+                    <p class="text-gray-700">Ibadah Umum</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition duration-300">
+                    <div class="bg-blue-900 text-white p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-moon text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-2">Persekutuan Doa</h3>
+                    <p class="text-gray-600 mb-2">Rabu, 19.00 - 21.00 WIB</p>
+                    <p class="text-gray-700">Doa Syafaat</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition duration-300">
+                    <div class="bg-blue-900 text-white p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-bible text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-2">Sekolah Minggu</h3>
+                    <p class="text-gray-600 mb-2">Minggu, 08.00 - 10.00 WIB</p>
+                    <p class="text-gray-700">Untuk Anak-Anak</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition duration-300">
+                    <div class="bg-blue-900 text-white p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-music text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-2">Koor Pemuda</h3>
+                    <p class="text-gray-600 mb-2">Sabtu, 18.00 - 20.00 WIB</p>
+                    <p class="text-gray-700">Latihan Paduan Suara</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Galeri Kegiatan</h2>
+                <div class="w-24 h-1 bg-yellow-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item group overflow-hidden rounded-lg shadow-md">
+                    <img src="ibadah.jpg">
+                    <div class="p-4 bg-gray-50">
+                        <h3 class="text-lg font-bold text-blue-900 mb-2">Ibadah Minggu Pagi</h3>
+                        <p class="text-gray-600">Setiap Minggu pukul 07.00 WIB</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item group overflow-hidden rounded-lg shadow-md">
+                    <img src="peneguhan sidi.jpeg" alt="Peneguhan sidi dengan pendeta memberikan berkat kepada para pemuda yang berlutut" class="w-full h-64 object-cover gallery-img">
+                    <div class="p-4 bg-gray-50">
+                        <h3 class="text-lg font-bold text-blue-900 mb-2">Peneguhan Sidi</h3>
+                        <p class="text-gray-600">Perayaan tahunan untuk pemuda</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item group overflow-hidden rounded-lg shadow-md">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2f22c2f0-ef81-419b-a523-2525c1be9b77.png" alt="Acara Natal dengan pohon natal besar dan anak-anak berpakaian malaikat" class="w-full h-64 object-cover gallery-img">
+                    <div class="p-4 bg-gray-50">
+                        <h3 class="text-lg font-bold text-blue-900 mb-2">Perayaan Natal</h3>
+                        <p class="text-gray-600">Acara tahunan gereja</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item group overflow-hidden rounded-lg shadow-md">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/82cff766-9158-4f43-ad86-f17d24cbe007.png" alt="Retreat pemuda di alam dengan aktivitas api unggun dan penyampaian firman" class="w-full h-64 object-cover gallery-img">
+                    <div class="p-4 bg-gray-50">
+                        <h3 class="text-lg font-bold text-blue-900 mb-2">Retreat Pemuda</h3>
+                        <p class="text-gray-600">Tahunan di pegunungan</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item group overflow-hidden rounded-lg shadow-md">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/821d46fe-a42a-4d96-bd60-2f8211462626.png" alt="Pelayanan sosial membagi makanan kepada masyarakat kurang mampu" class="w-full h-64 object-cover gallery-img">
+                    <div class="p-4 bg-gray-50">
+                        <h3 class="text-lg font-bold text-blue-900 mb-2">Pelayanan Sosial</h3>
+                        <p class="text-gray-600">Memberi kepada yang membutuhkan</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item group overflow-hidden rounded-lg shadow-md">
+                    <img src="sekolah minggu.jpg" alt="Kelas sekolah minggu dengan guru yang sedang mengajar anak-anak dengan alat peraga" class="w-full h-64 object-cover gallery-img">
+                    <div class="p-4 bg-gray-50">
+                        <h3 class="text-lg font-bold text-blue-900 mb-2">Sekolah Minggu</h3>
+                        <p class="text-gray-600">Pendidikan iman untuk anak</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <button class="bg-blue-900 hover:bg-blue-800 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300">
+                    Lihat Galeri Lengkap
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Hubungi Kami</h2>
+                <div class="w-24 h-1 bg-yellow-500 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <h3 class="text-2xl font-bold mb-6">Informasi Kontak</h3>
+                    
+                    <div class="mb-8">
+                        <h4 class="text-xl font-semibold mb-4"><i class="fas fa-map-marker-alt text-yellow-500 mr-3"></i> Alamat Gereja</h4>
+                        <p class="mb-6">Jl. Simpang Huno Desa Hou Kec. Bawolato Kab. Nias, Prov. Sumatera Utara 20153</p>
+                        
+                        <div class="bg-blue-800 p-4 rounded-lg">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.0003135265755!2d98.6690727!3d3.5922577!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x303131cc1c13042d%3A0x2cf7aa7ed558d37a!2sMedan!5e0!3m2!1sen!2sid!4v1234567890123!5m2!1sen!2sid" 
+                                width="100%" 
+                                height="250" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                class="rounded-lg"
+                                title="Peta lokasi Gereja BNKP Ewodumba di Medan"></iframe>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-2"><i class="fas fa-phone-alt text-yellow-500 mr-3"></i> Telepon</h4>
+                        <p class="mb-4">+62 812 3456 7890</p>
+                        
+                        <h4 class="text-xl font-semibold mb-2"><i class="fas fa-envelope text-yellow-500 mr-3"></i> Email</h4>
+                        <p class="mb-4">info@bnkp-ewodumba.id</p>
+                        
+                        <h4 class="text-xl font-semibold mb-2"><i class="fab fa-whatsapp text-yellow-500 mr-3"></i> WhatsApp</h4>
+                        <p>+62 812 3456 7890</p>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <h3 class="text-2xl font-bold mb-6">Kirim Pesan</h3>
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="name" class="block mb-1">Nama Lengkap</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 text-white placeholder-blue-300 focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                            </div>
+                            <div>
+                                <label for="email" class="block mb-1">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 text-white placeholder-blue-300 focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block mb-1">Subjek</label>
+                            <input type="text" id="subject" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 text-white placeholder-blue-300 focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-1">Pesan</label>
+                            <textarea id="message" rows="6" class="w-full px-4 py-2 rounded bg-blue-800 border border-blue-700 text-white placeholder-blue-300 focus:outline-none focus:ring-2 focus:ring-yellow-500"></textarea>
+                        </div>
+                        <button type="submit" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full text-lg transition duration-300 w-full md:w-auto">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="mb-8 md:mb-0">
+                    <img src="Logo_BNKP.png" alt="Logo kecil BNKP Ewodumba" class="h-16 w-16 mb-4">
+                    <h3 class="text-xl font-bold mb-4">BNKP EWODUMBA</h3>
+                    <p>Gereja yang mengedepankan kasih Kristus dan pelayanan kepada masyarakat.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4 border-b border-blue-800 pb-2">Tautan Cepat</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-yellow-500 transition">Beranda</a></li>
+                        <li><a href="#about" class="hover:text-yellow-500 transition">Tentang Kami</a></li>
+                        <li><a href="#schedule" class="hover:text-yellow-500 transition">Jadwal Ibadah</a></li>
+                        <li><a href="#gallery" class="hover:text-yellow-500 transition">Galeri</a></li>
+                        <li><a href="#contact" class="hover:text-yellow-500 transition">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4 border-b border-blue-800 pb-2">Pelayanan</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-yellow-500 transition">Sekolah Minggu</a></li>
+                        <li><a href="#" class="hover:text-yellow-500 transition">Pemuda Remaja</a></li>
+                        <li><a href="#" class="hover:text-yellow-500 transition">Ibu-Ibu</a></li>
+                        <li><a href="#" class="hover:text-yellow-500 transition">Bapak-Bapak</a></li>
+                        <li><a href="#" class="hover:text-yellow-500 transition">Paduan Suara</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4 border-b border-blue-800 pb-2">Media Sosial</h3>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="bg-blue-800 hover:bg-blue-700 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-blue-800 hover:bg-blue-700 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="bg-blue-800 hover:bg-blue-700 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="bg-blue-800 hover:bg-blue-700 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                    <p>Berita terbaru dan siaran langsung ibadah dapat diikuti melalui media sosial kami.</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 mt-12 pt-8 text-center text-blue-300">
+                <p>© 2025 Gereja BNKP Ewodumba. Seluruh hak cipta dilindungi.</p>
+                <p class="mt-2">Dibangun dengan kasih untuk melayani Tuhan dan sesama.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            
+            const icon = this.querySelector('i');
+            if (menu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                        const icon = document.getElementById('mobile-menu-button').querySelector('i');
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                }
+            });
+        });
+        
+        // Form submission handling
+        const contactForm = document.querySelector('#contact form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Here you would typically send the form data to a server
+                // For demo purposes, we'll just show an alert
+                alert('Terima kasih atas pesan Anda! Kami akan segera menghubungi Anda kembali.');
+                this.reset();
+            });
+        }
+    </script>
+</body>
+</html>
+
